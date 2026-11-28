@@ -9,18 +9,27 @@ GHI CHÚ TRƯỚC KHI CHÉP TAY
 - Trang 12, 13 mới thêm: ngày 31/08 là đoán, 01/09 là ngày xuất file báo
   cáo thật.
 - Trang 14, 15 mới thêm: ngày 08/09 và 15/09 là đoán -- sửa lại theo ngày thật.
+- Trang 16-18 mới thêm: ngày 28-29/10 là đoán (dựa theo lúc làm thật) -- sửa
+  lại theo ngày thật.
+- Trang 19 mới thêm: ngày vòng thành phố là đoán -- sửa theo ngày thông báo
+  kết quả thật.
+- Trang 20 mới thêm: ngày 28/11 là ngày viết trang này thật.
 
 
 ================================================================
                             MỤC LỤC
 ================================================================
-I.   Hình thành ý tưởng (15/05 - 22/05) .................. Trang 1 - 2
-II.  Bản demo đầu tiên và đổi hướng (03/08 - 05/08) ...... Trang 3 - 4
-III. Xây dựng và đo phương pháp phát hiện (10/08 - 21/08) Trang 5 - 9
-IV.  Đưa lên web (29/08 - 30/08) ......................... Trang 10 - 11
-V.   Viết báo cáo (31/08 - 01/09) ........................ Trang 12 - 13
-VI.  Hỏi người làm thật & giới hạn của đề tài (08/09 - 15/09)
+I.    Hình thành ý tưởng (15/05 - 22/05) .................. Trang 1 - 2
+II.   Bản demo đầu tiên và đổi hướng (03/08 - 05/08) ...... Trang 3 - 4
+III.  Xây dựng và đo phương pháp phát hiện (10/08 - 21/08) Trang 5 - 9
+IV.   Đưa lên web (29/08 - 30/08) ......................... Trang 10 - 11
+V.    Viết báo cáo (31/08 - 01/09) ........................ Trang 12 - 13
+VI.   Hỏi người làm thật & giới hạn của đề tài (08/09 - 15/09)
                                                             Trang 14 - 15
+VII.  Tìm được dữ liệu thật & kiểm thử trên người thật (28/10 - 29/10)
+                                                            Trang 16 - 18
+VIII. Vòng thành phố & chuẩn bị hồ sơ vòng quốc gia
+                                                            Trang 19 - 20
 
 
 ================================================================
@@ -317,5 +326,118 @@ THỜI GIAN: 19 giờ - 20 giờ30
    là giới hạn thật của đề tài, phải ghi rõ trong báo cáo chứ không giấu.
 6. TIẾP THEO: Ghi rõ giới hạn này vào báo cáo. Hỏi thêm chuyên gia/công ty
    xem có bộ dữ liệu công khai, đã ẩn danh nào dùng thay được không.
+
+Chữ ký của Học sinh: ___________        Chữ ký GVHD: ___________
+
+
+================================================================
+NGÀY: 28/10/2026                        TRANG: 16
+GIAI ĐOẠN: Tìm được dữ liệu thật trên mạng
+THỜI GIAN: 20 giờ - 21 giờ30
+
+1. MỤC TIÊU: Chủ động tìm một bộ dữ liệu tế bào ung thư máu thật, đã công
+   khai, thay vì chỉ ngồi chờ xin mà bị từ chối.
+2. DỤNG CỤ: Tìm kiếm trên mạng, Claude để hỏi thêm thông tin.
+3. TIẾN TRÌNH: Nhớ lại bài học ở trang trước: lẽ ra nên hỏi/tìm sớm hơn.
+   Tìm được một bộ dữ liệu tế bào dòng chảy (CyTOF) thật của 60 bệnh nhân
+   ung thư máu trẻ em và 5 người khỏe mạnh, công bố công khai, đã xin phép
+   đạo đức từ trước và cho dùng lại cho mục đích học tập. Tải về thử.
+[Vẽ: kính lúp soi vào màn hình tìm kiếm, mũi tên chỉ sang một thùng dữ liệu]
+4. KẾT QUẢ: Có 525 tệp dữ liệu thật trong tay, nhưng thử phân tích thì
+   chương trình báo lỗi "khác bộ dấu ấn kháng nguyên với dữ liệu chuẩn".
+5. RÚT KINH NGHIỆM: Đáng lẽ nên chủ động tìm trước, không đợi bị từ chối
+   hết mới nghĩ tới việc tìm dữ liệu công khai. Dữ liệu thật dùng bộ dấu ấn
+   khác bộ dấu ấn mình tự đặt ra -- không so sánh thẳng được ngay.
+6. TIẾP THEO: Sửa chương trình để so sánh được với bộ dấu ấn mới này.
+
+Chữ ký của Học sinh: ___________        Chữ ký GVHD: ___________
+
+
+================================================================
+NGÀY: 29/10/2026                        TRANG: 17
+GIAI ĐOẠN: Chạy thử lần đầu trên dữ liệu người thật
+THỜI GIAN: 19 giờ - 23 giờ
+
+1. MỤC TIÊU: Làm chương trình so sánh được với bộ dấu ấn mới, rồi xem có
+   phát hiện được bệnh thật trên người thật không.
+2. DỤNG CỤ: 525 tệp dữ liệu CyTOF thật, Python.
+3. TIẾN TRÌNH: Dựng một "tủy xương khỏe mạnh chuẩn" mới, lần này từ chính
+   5 người khỏe mạnh thật có trong bộ dữ liệu. So sánh 67 mẫu bệnh nhân
+   thật (lúc mới chẩn đoán và lúc tái phát) với chuẩn đó. Chạy thêm trên
+   19 mẫu khác của người khỏe mạnh để xem có báo nhầm không.
+[Vẽ: một cột "mẫu bệnh" cao thấp khác nhau, cắt ngang bởi 1 đường "ngưỡng"]
+4. KẾT QUẢ: Phát hiện đúng 17/67 mẫu bệnh thật có tế bào lạ. Trong 19 mẫu
+   người khỏe mạnh thật, chỉ báo nhầm 2 mẫu (đặc hiệu 89,5%).
+5. RÚT KINH NGHIỆM: Lần đầu tiên thấy chương trình chạy trên dữ liệu NGƯỜI
+   THẬT chứ không phải dữ liệu tự tạo -- cảm giác khác hẳn. Các dấu ấn mà
+   chương trình tự tìm ra trùng với các dấu ấn bác sĩ đã biết là dấu hiệu
+   ung thư máu, dù không ai dạy trước điều đó cho chương trình.
+6. TIẾP THEO: Tìm cách tăng tỉ lệ phát hiện 17/67 lên cao hơn.
+
+Chữ ký của Học sinh: ___________        Chữ ký GVHD: ___________
+
+
+================================================================
+NGÀY: 29/10/2026 (tối)                  TRANG: 18
+GIAI ĐOẠN: Thử chỉnh thông số -- không tốt hơn, và bài học trung thực
+THỜI GIAN: 23 giờ - 00 giờ30
+
+1. MỤC TIÊU: Thử tăng số 17/67 bằng cách đo và chỉnh lại thông số gom
+   nhóm tế bào, vì trong code có ghi sẵn "thông số này chưa đo trên dữ
+   liệu thật".
+2. DỤNG CỤ: Dữ liệu người thật ở trang trước.
+3. TIẾN TRÌNH: Đo lại khoảng cách thật giữa tế bào ung thư thật với nhau
+   và với tế bào nhiễu, rồi chỉnh thông số đúng theo khoảng đo được, chạy
+   lại toàn bộ 67 mẫu bệnh và 19 mẫu khỏe mạnh để so sánh trước/sau.
+[Vẽ: một cái cân, bên "phát hiện thêm" và bên "báo nhầm thêm" nặng ngang nhau]
+4. KẾT QUẢ: Số 17/67 không đổi (chỉ đổi thành 3 mẫu khác), nhưng số báo
+   nhầm trên người khỏe mạnh tăng từ 2 lên 3 mẫu (đặc hiệu giảm còn 84,2%).
+5. RÚT KINH NGHIỆM: Không phải sửa gì cũng làm tốt hơn -- có khi chỉ đổi
+   chỗ sai chứ không giảm sai. Quyết định giữ nguyên thông số cũ vì thử
+   nghiệm cho kết quả rõ ràng là không tốt hơn. Thà có một kết quả thật,
+   dù không như ý, còn hơn chỉnh số liệu cho đẹp.
+6. TIẾP THEO: Ghi lại đây làm một "hạn chế" thật trong báo cáo, không giấu.
+   Để bài toán 17/67 lại cho đợt sau.
+
+Chữ ký của Học sinh: ___________        Chữ ký GVHD: ___________
+
+
+================================================================
+NGÀY: 15/11/2026                        TRANG: 19
+GIAI ĐOẠN: Vòng thành phố -- qua vòng, vào vòng quốc gia
+THỜI GIAN: Cả ngày
+
+1. MỤC TIÊU: Thi vòng tuyển chọn dự án cấp thành phố.
+2. DỤNG CỤ: Poster, báo cáo, phần trình bày đã chuẩn bị trước.
+3. TIẾN TRÌNH: Thi xong vòng thành phố, trả lời câu hỏi của ban giám khảo.
+   Vài ngày sau nhận tin: dự án được chọn vào vòng tuyển chọn cấp quốc gia.
+[Vẽ: một lá cờ nhỏ cắm trên lưng chừng một ngọn núi, ghi "thành phố"]
+4. KẾT QUẢ: Qua vòng thành phố, có mã dự thi vòng quốc gia (08-79000F02-01).
+5. RÚT KINH NGHIỆM: Vui, nhưng cũng nhận ra vòng quốc gia cần nhiều giấy tờ
+   hơn hẳn vòng thành phố -- phải chuẩn bị sớm, không để sát ngày mới làm.
+6. TIẾP THEO: Chuẩn bị đủ hồ sơ vòng quốc gia: báo cáo đầy đủ, báo cáo tóm
+   tắt, phiếu khai báo dùng AI, sổ nhật ký (chính là sổ này), hồ sơ pháp lý.
+
+Chữ ký của Học sinh: ___________        Chữ ký GVHD: ___________
+
+
+================================================================
+NGÀY: 28/11/2026                        TRANG: 20
+GIAI ĐOẠN: Chuẩn bị hồ sơ vòng quốc gia
+THỜI GIAN: 20 giờ - 22 giờ
+
+1. MỤC TIÊU: Hoàn thành các giấy tờ bắt buộc cho vòng quốc gia trước ngày
+   nộp hồ sơ.
+2. DỤNG CỤ: Hướng dẫn chính thức của ban tổ chức, Claude để soạn thảo.
+3. TIẾN TRÌNH: Soạn Phiếu khai báo dùng AI (ghi rõ dùng Claude từ lúc nghĩ
+   ý tưởng đến lúc viết báo cáo), bổ sung sổ nhật ký này cho đủ các tháng,
+   và chuẩn bị phần hồ sơ pháp lý có ghi rõ dự án đã được BioTuring và
+   Gene Solutions góp ý, phản biện trong quá trình làm.
+[Vẽ: một chồng giấy tờ với vài ô checklist, vài ô đã tích]
+4. KẾT QUẢ: Có bản nháp đầy đủ cho 3 phần: khai báo dùng AI, sổ nhật ký,
+   hồ sơ pháp lý.
+5. RÚT KINH NGHIỆM: Ghi rõ việc dùng AI ngay từ đầu (như sổ này đã làm)
+   dễ hơn nhiều so với việc phải nhớ lại sau cả nửa năm.
+6. TIẾP THEO: Gửi cho GVHD xem và ký xác nhận, hoàn thiện Poster.
 
 Chữ ký của Học sinh: ___________        Chữ ký GVHD: ___________

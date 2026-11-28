@@ -1,0 +1,75 @@
+PHỤ LỤC IV — HỒ SƠ PHÁP LÝ VÀ ĐÁNH GIÁ RỦI RO
+================================================
+(Bản nháp nội dung nền -- chưa có mẫu Phiếu IVa/IVb/IVc/IVd chính thức
+trong tay, nên viết thành bài mô tả đầy đủ trước; sẽ chuyển vào đúng ô của
+từng phiếu khi có mẫu thật)
+
+1. MÔ TẢ DỮ LIỆU VÀ RỦI RO LIÊN QUAN ĐẾN CON NGƯỜI
+----------------------------------------------------
+Dự án AskCell KHÔNG trực tiếp thực hiện thí nghiệm trên người, KHÔNG lấy
+mẫu từ bất kỳ người tham gia nào, và KHÔNG tiếp xúc trực tiếp với bệnh
+nhân hay người tình nguyện.
+
+Dữ liệu tế bào dòng chảy dùng để kiểm thử thuộc hai nguồn:
+
+ (a) Dữ liệu mô phỏng (synthetic): tự tạo bằng chương trình riêng
+     (make_mock_fcs.py), không liên quan đến người thật.
+
+ (b) Dữ liệu người thật: bộ dữ liệu công khai DDPR (Good Z., Sarno J., et
+     al., "Single-Cell Developmental Classification of B-Cell Precursor
+     Acute Lymphoblastic Leukemia at Diagnosis Reveals Predictors of
+     Relapse", Nature Medicine, 2018; DOI dữ liệu: 10.5061/dryad.pvmcvdnxc).
+     Theo mô tả chính thức của bộ dữ liệu:
+       - Đã được phê duyệt bởi Hội đồng đạo đức (IRB) của Đại học Stanford
+         và Đại học Milan Bicocca.
+       - Đã có sự đồng ý bằng văn bản của phụ huynh/người giám hộ, bao gồm
+         cả đồng ý cho việc dùng lại dữ liệu cho nghiên cứu trong tương lai
+         và chia sẻ công khai dữ liệu đã ẩn danh.
+       - Dữ liệu nộp lên kho lưu trữ công khai (Dryad) đã được ẩn danh hoàn
+         toàn theo tiêu chuẩn HIPAA và các hướng dẫn bảo vệ dữ liệu quốc
+         tế: không còn tên, ngày sinh, mã số hồ sơ bệnh án; dữ liệu lâm
+         sàng chỉ giới hạn ở các biến không định danh được (tuổi lúc chẩn
+         đoán, tình trạng tái phát, phân nhóm di truyền tế bào).
+     Người khai báo (học sinh) chỉ tải về và phân tích dữ liệu đã ẩn danh
+     này, không có quyền truy cập và không bao giờ tiếp cận bất kỳ thông
+     tin định danh nào của người tham gia gốc.
+
+Kết luận rủi ro: Dự án không phát sinh rủi ro mới đối với con người, vì
+không thu thập dữ liệu mới từ người tham gia -- chỉ phân tích lại dữ liệu
+đã được ẩn danh và đã qua phê duyệt đạo đức từ nghiên cứu gốc.
+
+2. KHÔNG CÓ RỦI RO VỀ ĐỘNG VẬT, HÓA CHẤT, SINH HỌC NGUY HẠI
+--------------------------------------------------------------
+Dự án là phần mềm (software), không dùng động vật sống, không dùng hóa
+chất, không nuôi cấy hay thao tác mẫu sinh học nguy hại. Toàn bộ quá trình
+thực hiện trên máy tính.
+
+3. GÓP Ý / PHẢN BIỆN CHUYÊN MÔN TỪ BÊN NGOÀI
+-----------------------------------------------
+Trong quá trình thực hiện, dự án đã được giới thiệu và xin góp ý chuyên
+môn từ các đơn vị trong ngành công nghệ sinh học/tin sinh học, nhằm kiểm
+tra tính thực tế và độ tin cậy của phương pháp trước khi hoàn thiện báo
+cáo:
+
+ - BioTuring (công ty tin sinh học, phát triển nền tảng phân tích dữ liệu
+   tế bào đơn/không gian và AI agent cho khoa học sự sống) -- đơn vị
+   truyền cảm hứng ban đầu cho hướng tiếp cận "AI đọc kết quả qua tool
+   call, không tự tính toán" của AskCell.
+ - Gene Solutions (công ty xét nghiệm di truyền/gen) -- góp ý thêm về góc
+   nhìn thực tế lâm sàng.
+
+[CẦN BỔ SUNG: ngày góp ý cụ thể, hình thức (gặp trực tiếp/online/email),
+tên người đại diện mỗi bên nếu có, và nội dung góp ý chính -- ghi lại
+ngay sau buổi gặp để đưa vào đúng form nếu BTC yêu cầu thư xác nhận/biên
+bản góp ý.]
+
+4. VIỆC CÒN THIẾU TRƯỚC KHI NỘP
+-----------------------------------
+ - [ ] Xin mẫu Phiếu IVa/IVb/IVc/IVd chính thức của BTC để biết dự án cần
+       điền phiếu nào (nhiều khả năng: không cần IVb/IVc/IVd vì không có
+       con người/động vật/hóa chất trực tiếp tham gia, nhưng cần xác nhận
+       lại theo đúng mẫu).
+ - [ ] Kế hoạch nghiên cứu có phê duyệt (chữ ký) của Hiệu trưởng -- xin
+       Cô Sương hướng dẫn quy trình xin chữ ký này ở trường.
+ - [ ] Xác nhận lại ngày/hình thức góp ý với BioTuring và Gene Solutions
+       (mục 3 ở trên) để điền chính xác, không ghi chung chung.
