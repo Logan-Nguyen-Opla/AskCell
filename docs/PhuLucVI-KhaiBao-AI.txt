@@ -1,121 +1,106 @@
-PHỤ LỤC VI — PHIẾU KHAI BÁO SỬ DỤNG AI / CÔNG CỤ SỐ
-=====================================================
-(Bản nháp nội dung — chép/dán vào đúng mẫu chính thức của BTC khi có mẫu)
+PHỤ LỤC VI — PHIẾU KHAI BÁO SỬ DỤNG CÔNG NGHỆ SỐ, TRÍ TUỆ NHÂN TẠO
+========================================================================
+(Nội dung khớp đúng theo mẫu chính thức trong Công văn 7292/BGDĐT-GDPT.
+Chép/đánh máy trực tiếp vào mẫu thật; các chỗ ghi [CẦN ĐIỀN] là thông tin
+cá nhân tôi không có, Nam Long tự điền.)
 
-1. THÔNG TIN DỰ ÁN
+I. THÔNG TIN CHUNG
 -------------------
-Tên dự án: AskCell — Phát hiện quần thể tế bào bất thường trong xét nghiệm
-           tế bào dòng chảy (xét nghiệm ung thư máu)
-Mã dự án:  08-79000F02-01
-Lĩnh vực:  Phần mềm hệ thống
-Nhóm thực hiện: Nguyễn Long, Nguyễn Nam Long
-GVHD:      Cô Đào Thị Thảo Sương
-Người khai báo phần này: Nguyễn Nam Long
+Tên dự án dự thi: AskCell — Phát hiện quần thể tế bào bất thường trong
+                  xét nghiệm tế bào dòng chảy – Xét nghiệm ung thư máu
+Lĩnh vực dự thi: Phần mềm hệ thống
+Họ và tên học sinh/nhóm trưởng: [CẦN ĐIỀN]
+Họ và tên thành viên (nếu có): Nguyễn Long
+Họ và tên người hướng dẫn nghiên cứu: Đào Thị Thảo Sương
+Cơ sở giáo dục: [CẦN ĐIỀN]
+Đơn vị dự thi: [CẦN ĐIỀN]
 
-2. CÓ SỬ DỤNG AI / CÔNG CỤ SỐ TRONG DỰ ÁN KHÔNG?
---------------------------------------------------
-[X] Có          [ ] Không
+II. KÊ KHAI SỬ DỤNG CÔNG NGHỆ SỐ, TRÍ TUỆ NHÂN TẠO
+-----------------------------------------------------
 
-Tên công cụ: Claude (Claude Code, Anthropic) — mô hình Claude Sonnet.
-Dùng xuyên suốt từ lúc nghĩ ý tưởng (15/05/2026) đến lúc chuẩn bị hồ sơ
-vòng quốc gia (tháng 11/2026). Phần khai báo chi tiết theo câu lệnh
-(Phụ lục này) tập trung vào giai đoạn từ 30/09/2026 trở đi theo đúng
-yêu cầu của BTC.
+1. CÔNG CỤ SỬ DỤNG
 
-3. MỤC ĐÍCH VÀ PHẠM VI SỬ DỤNG
--------------------------------
-AI ĐƯỢC dùng để:
- - Giải thích kiến thức nền (huyết học, flow cytometry, CyTOF, các dấu ấn
-   CD) mà người khai báo chưa biết trước, để từ đó tự thiết kế phương pháp.
- - Viết và sửa code (Python, React) theo đúng thiết kế/thuật toán do người
-   khai báo quyết định -- không để AI tự chọn thuật toán thay mình.
- - Tìm và sửa lỗi kỹ thuật (debug), viết test kiểm tra code.
- - Tìm kiếm tài liệu khoa học công khai (bài báo, bộ dữ liệu công khai như
-   DDPR) để tham khảo và trích dẫn.
- - Soát lỗi chính tả, cách diễn đạt, dịch thuật (Việt <-> Anh) cho báo cáo,
-   sổ nhật ký, các phụ lục.
- - Là "agent" bên trong chính sản phẩm AskCell: trả lời câu hỏi về kết quả
-   phân tích bằng cách gọi công cụ đọc số liệu đã tính sẵn, không tự tính
-   toán hay bịa số liệu (xem Chương 3, mục phương pháp, của Báo cáo đầy đủ).
+ TT | Tên công cụ công nghệ    | Công việc/nội dung sử dụng          | Mức độ sử dụng          | Ghi chú
+ ----|---------------------------|--------------------------------------|---------------------------|----------------------------------
+ 1  | Claude (Claude Code,      | Giải thích kiến thức nền (huyết      | Thường xuyên, tập trung  | Hướng đi, ý tưởng ban đầu và
+    | Anthropic)                | học, flow cytometry, CyTOF, các dấu  | ở giai đoạn đầu (05-     | quyết định đổi hướng đề tài do
+    |                           | ấn CD) mà học sinh chưa biết trước   | 08/2026)                 | học sinh tự quyết định
+ 2  | Claude (Claude Code,      | Viết và sửa code (Python, React)     | Thường xuyên, xuyên      | Thuật toán và phương pháp (2
+    | Anthropic)                | theo đúng thiết kế/thuật toán do học | suốt dự án               | giai đoạn: đánh dấu + gom
+    |                           | sinh quyết định                      |                           | nhóm) do học sinh tự thiết kế
+ 3  | Claude (Claude Code,      | Tìm và sửa lỗi kỹ thuật (debug),     | Thường xuyên             | -
+    | Anthropic)                | viết test kiểm tra code              |                           |
+ 4  | Claude (Claude Code,      | Tìm kiếm tài liệu khoa học công      | Một vài lần, tập trung   | Bộ dữ liệu DDPR dùng để kiểm
+    | Anthropic)                | khai và bộ dữ liệu công khai đã ẩn   | ở 10/2026                | thử trên người thật, đã công bố
+    |                           | danh để tham khảo/kiểm thử           |                           | công khai, có giấy phép dùng lại
+ 5  | Claude (Claude Code,      | Soát lỗi chính tả, cách diễn đạt,    | Thường xuyên khi viết    | -
+    | Anthropic)                | dịch Việt-Anh cho báo cáo/phụ lục    | tài liệu                 |
+ 6  | Claude (Claude API,       | Là AI agent bên trong chính sản      | Một phần cố định của     | AI chỉ đọc số liệu đã tính sẵn
+    | tích hợp trong sản phẩm)  | phẩm AskCell: trả lời câu hỏi người  | sản phẩm                 | qua tool-call, không tự tính
+    |                           | dùng về kết quả phân tích            |                           | toán hay bịa số liệu — xem
+    |                           |                                       |                           | Báo cáo đầy đủ, Chương 3
 
-AI KHÔNG được dùng để:
- - Tự nghĩ ý tưởng ban đầu hay tự chọn hướng nghiên cứu -- ý tưởng AskCell,
-   quyết định đổi hướng đề tài (trang 4 sổ nhật ký), và quyết định phương
-   pháp 2 giai đoạn (đánh dấu + gom nhóm) đều do người khai báo tự quyết
-   định, AI chỉ hỗ trợ giải thích kiến thức nền.
- - Tự diễn giải hay kết luận khoa học thay người khai báo. Mọi số liệu, kết
-   luận, hạn chế nêu trong báo cáo đều do người khai báo tự đọc, tự hiểu và
-   chịu trách nhiệm.
- - Thu thập hoặc xử lý bất kỳ dữ liệu bệnh nhân thật nào ngoài tầm kiểm
-   soát của người khai báo. Bộ dữ liệu người thật dùng trong dự án (DDPR)
-   là dữ liệu công khai, đã ẩn danh, đã được cho phép dùng lại cho học tập
-   (xem nguồn trích dẫn trong Báo cáo đầy đủ).
+2. MINH CHỨNG SỬ DỤNG TRÍ TUỆ NHÂN TẠO
+----------------------------------------
+Tên công cụ: Claude (Claude Code và Claude API), Anthropic.
 
-4. CAM KẾT
------------
-Tôi, Nguyễn Nam Long, cam kết:
- - Hiểu và có thể giải thích toàn bộ nội dung kỹ thuật và khoa học của dự
-   án, kể cả những phần có sự hỗ trợ của AI trong lúc viết.
- - Mọi số liệu báo cáo trong dự án đều là số liệu thật, được tính toán
-   trực tiếp từ code của dự án, không qua chỉnh sửa hay làm đẹp bởi AI.
- - Sẽ trả lời được mọi câu hỏi của Ban giám khảo về cách hoạt động của
-   chương trình mà không cần tra cứu AI tại chỗ.
+Nhật ký câu lệnh/tóm tắt các câu lệnh và phản hồi:
 
-Chữ ký học sinh: _____________________     Ngày: ____________
-Chữ ký GVHD xác nhận: _____________________ Ngày: ____________
+ Trước 30/09/2026 (tóm tắt ngắn gọn):
+  15/05 - 30/08/2026: Hỏi Claude để học React/deck.gl, học kiến thức flow
+  cytometry/hematogones, viết và sửa code pipeline phát hiện 2 giai đoạn,
+  sửa lỗi triển khai web (hết bộ nhớ, hết giờ chờ). Chi tiết từng ngày xem
+  Sổ nhật ký nghiên cứu (Phụ lục V), trang 1-11.
+
+  31/08 - 15/09/2026: Hỏi Claude để lên dàn ý và viết báo cáo nghiên cứu,
+  soát lỗi chính tả/diễn đạt. Chi tiết xem Sổ nhật ký nghiên cứu, trang
+  12-15.
+
+ Từ 30/09/2026 trở đi (chi tiết):
+
+  Ngày 28/10/2026
+  Câu lệnh chính: Tìm giúp bộ dữ liệu tế bào ung thư máu thật, công khai,
+  đã ẩn danh, có thể dùng cho dự án học sinh.
+  Phản hồi/kết quả: AI tìm ra bộ dữ liệu DDPR (Good et al., Nature
+  Medicine, 2018) qua tìm kiếm trên mạng -- 525 tệp CyTOF thật, công khai,
+  đã xin phép đạo đức từ trước. Học sinh tự tải về và tự kiểm tra giấy
+  phép sử dụng trước khi dùng.
+
+  Ngày 29/10/2026
+  Câu lệnh chính: Sửa chương trình để đọc và so sánh được với bộ dấu ấn
+  kháng nguyên khác (bộ dấu ấn của DDPR), dựng một bộ chuẩn "tủy xương
+  khỏe mạnh" mới từ 5 người khỏe mạnh thật trong bộ dữ liệu, rồi chạy thử
+  trên 67 mẫu bệnh nhân thật và 19 mẫu người khỏe mạnh thật.
+  Phản hồi/kết quả: AI viết code theo đúng phương pháp đã có sẵn (không
+  đổi thuật toán), chạy và báo lại số liệu thật: 17/67 mẫu bệnh phát hiện
+  đúng, 2/19 mẫu khỏe mạnh báo nhầm. Học sinh tự đọc và quyết định đưa số
+  liệu này vào báo cáo.
+
+  Ngày 29/10/2026 (tối)
+  Câu lệnh chính: Thử đo lại và chỉnh thông số gom nhóm tế bào trên chính
+  dữ liệu thật, xem có tăng được tỉ lệ phát hiện 17/67 không.
+  Phản hồi/kết quả: AI đo lại thông số theo đúng phương pháp cũ, áp dụng
+  thử. Kết quả: không tốt hơn (tỉ lệ phát hiện không đổi, tỉ lệ báo nhầm
+  tăng) -- học sinh quyết định KHÔNG áp dụng thay đổi này, giữ nguyên
+  chương trình cũ. Quyết định do học sinh tự đưa ra sau khi tự xem số
+  liệu so sánh.
+
+  Ngày 28-29/11/2026
+  Câu lệnh chính: Giúp soạn thảo nội dung các phụ lục hồ sơ vòng quốc gia
+  (Phụ lục IV, VI) và bổ sung Sổ nhật ký nghiên cứu cho đủ các tháng.
+  Phản hồi/kết quả: AI soạn bản nháp nội dung theo đúng sự việc đã xảy ra
+  (đối chiếu lại lịch sử làm việc), học sinh đọc lại, sửa và xác nhận
+  trước khi dùng.
+
+ (Ghi chú: đây là log dạng tóm tắt theo đúng câu "nếu không có quyền truy
+ cập vào nhật ký câu lệnh, vui lòng cung cấp tóm tắt..." của mẫu chính
+ thức.)
+
+..........., ngày ..... tháng ..... năm 202...
+
+Người hướng dẫn nghiên cứu              Học sinh/Trưởng nhóm
+(Ký, ghi rõ họ tên)                      (Ký, ghi rõ họ tên)
 
 
-5. NHẬT KÝ CÂU LỆNH (PROMPT LOG) — BẢN TÓM TẮT
-================================================
-Ghi theo giai đoạn, đối chiếu với Sổ nhật ký nghiên cứu (Phụ lục V) để dễ
-kiểm tra chéo. Giai đoạn trước 30/09/2026 tóm tắt ngắn gọn; từ 30/09/2026
-trở đi ghi chi tiết hơn theo đúng yêu cầu khai báo.
-
---- Trước 30/09/2026 (tóm tắt) ---
-15/05 - 30/08: Hỏi Claude để học React/deck.gl, học kiến thức flow
-cytometry/hematogones, viết và sửa code pipeline phát hiện 2 giai đoạn,
-sửa lỗi triển khai web (hết bộ nhớ, hết giờ chờ). Chi tiết từng ngày xem
-Sổ nhật ký nghiên cứu, trang 1-11.
-
-31/08 - 15/09: Hỏi Claude để lên dàn ý và viết báo cáo nghiên cứu, soát
-lỗi chính tả/diễn đạt, dịch một số đoạn sang tiếng Anh. Chi tiết xem Sổ
-nhật ký nghiên cứu, trang 12-15.
-
---- Từ 30/09/2026 trở đi (chi tiết) ---
-Ngày: 28/10/2026
-Câu lệnh chính: Tìm giúp bộ dữ liệu tế bào ung thư máu thật, công khai,
-đã ẩn danh, có thể dùng cho dự án học sinh.
-Phản hồi/kết quả: AI tìm ra bộ dữ liệu DDPR (Good et al., Nature Medicine,
-2018) qua tìm kiếm trên mạng -- 525 tệp CyTOF thật, công khai, đã xin phép
-đạo đức từ trước. Người khai báo tự tải về và tự kiểm tra giấy phép sử
-dụng trước khi dùng.
-
-Ngày: 29/10/2026
-Câu lệnh chính: Sửa chương trình để đọc và so sánh được với bộ dấu ấn
-kháng nguyên khác (bộ dấu ấn của DDPR), dựng một bộ chuẩn "tủy xương khỏe
-mạnh" mới từ 5 người khỏe mạnh thật trong bộ dữ liệu, rồi chạy thử trên
-67 mẫu bệnh nhân thật và 19 mẫu người khỏe mạnh thật.
-Phản hồi/kết quả: AI viết code theo đúng phương pháp đã có sẵn (không đổi
-thuật toán), chạy và báo lại số liệu thật: 17/67 mẫu bệnh phát hiện đúng,
-2/19 mẫu khỏe mạnh báo nhầm. Người khai báo tự đọc và quyết định đưa số
-liệu này vào báo cáo.
-
-Ngày: 29/10/2026 (tối)
-Câu lệnh chính: Thử đo lại và chỉnh thông số gom nhóm tế bào trên chính dữ
-liệu thật, xem có tăng được tỉ lệ phát hiện 17/67 không.
-Phản hồi/kết quả: AI đo lại thông số theo đúng phương pháp cũ đã dùng cho
-dữ liệu giả, áp dụng thử. Kết quả: không tốt hơn (tỉ lệ phát hiện không
-đổi, tỉ lệ báo nhầm tăng) -- người khai báo quyết định KHÔNG áp dụng thay
-đổi này, giữ nguyên chương trình cũ. Quyết định này do người khai báo tự
-đưa ra sau khi tự xem số liệu so sánh.
-
-Ngày: 28/11/2026
-Câu lệnh chính: Giúp soạn thảo nội dung Phụ lục VI (phiếu này) và bổ sung
-Sổ nhật ký nghiên cứu cho đủ các tháng.
-Phản hồi/kết quả: AI soạn bản nháp nội dung theo đúng sự việc đã xảy ra
-(đối chiếu lại toàn bộ lịch sử làm việc), người khai báo đọc lại, sửa và
-xác nhận trước khi dùng.
-
-(Ghi chú: đây là log dạng tóm tắt theo yêu cầu "...hoặc bản tóm tắt câu
-lệnh, phản hồi" của hướng dẫn BTC. Nếu BTC yêu cầu log dạng chi tiết hơn/
-nguyên văn, cần trích xuất thêm từ lịch sử phiên làm việc.)
+                    Thành viên
+                    (Ký, ghi rõ họ tên)

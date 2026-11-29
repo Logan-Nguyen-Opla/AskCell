@@ -1,75 +1,141 @@
 PHỤ LỤC IV — HỒ SƠ PHÁP LÝ VÀ ĐÁNH GIÁ RỦI RO
 ================================================
-(Bản nháp nội dung nền -- chưa có mẫu Phiếu IVa/IVb/IVc/IVd chính thức
-trong tay, nên viết thành bài mô tả đầy đủ trước; sẽ chuyển vào đúng ô của
-từng phiếu khi có mẫu thật)
+(Nội dung khớp theo đúng 4 phiếu chính thức: IVa, IVb, IVc, IVd trong
+Công văn 7292/BGDĐT-GDPT. Các chỗ ghi [CẦN ĐIỀN] là thông tin cá nhân/
+ngày tháng tôi không có, Nam Long tự điền. Có 2 câu hỏi quan trọng ở cuối
+file cần Nam Long trả lời trước khi hoàn thiện IVc/IVd.)
 
-1. MÔ TẢ DỮ LIỆU VÀ RỦI RO LIÊN QUAN ĐẾN CON NGƯỜI
-----------------------------------------------------
-Dự án AskCell KHÔNG trực tiếp thực hiện thí nghiệm trên người, KHÔNG lấy
-mẫu từ bất kỳ người tham gia nào, và KHÔNG tiếp xúc trực tiếp với bệnh
-nhân hay người tình nguyện.
 
-Dữ liệu tế bào dòng chảy dùng để kiểm thử thuộc hai nguồn:
+PHIẾU IVa — PHÊ DUYỆT VÀ ĐÁNH GIÁ RỦI RO CỦA CƠ SỞ GIÁO DỤC
+==============================================================
 
- (a) Dữ liệu mô phỏng (synthetic): tự tạo bằng chương trình riêng
-     (make_mock_fcs.py), không liên quan đến người thật.
+1) a. Họ và tên học sinh/nhóm trưởng: [CẦN ĐIỀN]
+      Ngày sinh: [CẦN ĐIỀN]   Lớp: [CẦN ĐIỀN]
+      Số ĐDCN: [CẦN ĐIỀN]   Email: [CẦN ĐIỀN]   Điện thoại: [CẦN ĐIỀN]
+   b. Họ và tên thành viên: Nguyễn Long
+      Ngày sinh: [CẦN ĐIỀN]   Lớp: [CẦN ĐIỀN]
+      Số ĐDCN: [CẦN ĐIỀN]   Email: [CẦN ĐIỀN]   Điện thoại: [CẦN ĐIỀN]
 
- (b) Dữ liệu người thật: bộ dữ liệu công khai DDPR (Good Z., Sarno J., et
-     al., "Single-Cell Developmental Classification of B-Cell Precursor
-     Acute Lymphoblastic Leukemia at Diagnosis Reveals Predictors of
-     Relapse", Nature Medicine, 2018; DOI dữ liệu: 10.5061/dryad.pvmcvdnxc).
-     Theo mô tả chính thức của bộ dữ liệu:
-       - Đã được phê duyệt bởi Hội đồng đạo đức (IRB) của Đại học Stanford
-         và Đại học Milan Bicocca.
-       - Đã có sự đồng ý bằng văn bản của phụ huynh/người giám hộ, bao gồm
-         cả đồng ý cho việc dùng lại dữ liệu cho nghiên cứu trong tương lai
-         và chia sẻ công khai dữ liệu đã ẩn danh.
-       - Dữ liệu nộp lên kho lưu trữ công khai (Dryad) đã được ẩn danh hoàn
-         toàn theo tiêu chuẩn HIPAA và các hướng dẫn bảo vệ dữ liệu quốc
-         tế: không còn tên, ngày sinh, mã số hồ sơ bệnh án; dữ liệu lâm
-         sàng chỉ giới hạn ở các biến không định danh được (tuổi lúc chẩn
-         đoán, tình trạng tái phát, phân nhóm di truyền tế bào).
-     Người khai báo (học sinh) chỉ tải về và phân tích dữ liệu đã ẩn danh
-     này, không có quyền truy cập và không bao giờ tiếp cận bất kỳ thông
-     tin định danh nào của người tham gia gốc.
+2) Tên dự án: AskCell — Phát hiện quần thể tế bào bất thường trong xét
+   nghiệm tế bào dòng chảy – Xét nghiệm ung thư máu
 
-Kết luận rủi ro: Dự án không phát sinh rủi ro mới đối với con người, vì
-không thu thập dữ liệu mới từ người tham gia -- chỉ phân tích lại dữ liệu
-đã được ẩn danh và đã qua phê duyệt đạo đức từ nghiên cứu gốc.
+3) Trường: [CẦN ĐIỀN]   Điện thoại: [CẦN ĐIỀN]
+   Địa chỉ: [CẦN ĐIỀN]   Xã/Phường: [CẦN ĐIỀN]   Tỉnh/Thành phố: TP.HCM
+   Đơn vị dự thi: [CẦN ĐIỀN]
 
-2. KHÔNG CÓ RỦI RO VỀ ĐỘNG VẬT, HÓA CHẤT, SINH HỌC NGUY HẠI
---------------------------------------------------------------
-Dự án là phần mềm (software), không dùng động vật sống, không dùng hóa
-chất, không nuôi cấy hay thao tác mẫu sinh học nguy hại. Toàn bộ quá trình
-thực hiện trên máy tính.
+4) a. Người hướng dẫn nghiên cứu: Đào Thị Thảo Sương
+      Điện thoại/email: [CẦN ĐIỀN]
+   b. Người hướng dẫn nghiên cứu: (không có người thứ 2)
 
-3. GÓP Ý / PHẢN BIỆN CHUYÊN MÔN TỪ BÊN NGOÀI
------------------------------------------------
-Trong quá trình thực hiện, dự án đã được giới thiệu và xin góp ý chuyên
-môn từ các đơn vị trong ngành công nghệ sinh học/tin sinh học, nhằm kiểm
-tra tính thực tế và độ tin cậy của phương pháp trước khi hoàn thiện báo
-cáo:
+5) Dự án dự kiến thực hiện thí nghiệm/thu thập số liệu trong khoảng thời
+   gian:
+   Ngày bắt đầu: 15/05/2026 (ngày nghĩ ý tưởng, theo Sổ nhật ký nghiên
+   cứu trang 1)
+   Ngày kết thúc: [CẦN ĐIỀN — dự kiến khoảng 29/11/2026 hoặc ngày nộp hồ
+   sơ, tùy Nam Long/GVHD quyết định ghi ngày nào]
 
- - BioTuring (công ty tin sinh học, phát triển nền tảng phân tích dữ liệu
-   tế bào đơn/không gian và AI agent cho khoa học sự sống) -- đơn vị
-   truyền cảm hứng ban đầu cho hướng tiếp cận "AI đọc kết quả qua tool
-   call, không tự tính toán" của AskCell.
- - Gene Solutions (công ty xét nghiệm di truyền/gen) -- góp ý thêm về góc
-   nhìn thực tế lâm sàng.
+6) Thí nghiệm/Thu thập số liệu sẽ được thực hiện ở đâu?
+   [X] Tại nhà        [ ] Trường học   [ ] Cơ quan nghiên cứu
+   [ ] Thực địa        [ ] Nơi khác (ghi rõ) ……………………
+   (Toàn bộ việc viết code, phân tích dữ liệu đều thực hiện trên máy tính
+   cá nhân, tại nhà. Đánh dấu thêm "Trường học" nếu có buổi làm việc ở
+   trường -- Nam Long tự xác nhận.)
 
-[CẦN BỔ SUNG: ngày góp ý cụ thể, hình thức (gặp trực tiếp/online/email),
-tên người đại diện mỗi bên nếu có, và nội dung góp ý chính -- ghi lại
-ngay sau buổi gặp để đưa vào đúng form nếu BTC yêu cầu thư xác nhận/biên
-bản góp ý.]
+7) Liệt kê tất cả những nơi sẽ làm việc ngoài nhà trường (mỗi cơ quan
+   phải có 01 phiếu IVc sau khi hoàn thành):
+   -- Xem CÂU HỎI 1 ở cuối file trước khi điền mục này. Nếu BioTuring/
+   Gene Solutions chỉ góp ý/phản biện (không phải học sinh đến làm việc,
+   dùng thiết bị của họ, dưới sự giám sát của họ), thì mục này để trống
+   và KHÔNG cần phiếu IVc. --
 
-4. VIỆC CÒN THIẾU TRƯỚC KHI NỘP
------------------------------------
- - [ ] Xin mẫu Phiếu IVa/IVb/IVc/IVd chính thức của BTC để biết dự án cần
-       điền phiếu nào (nhiều khả năng: không cần IVb/IVc/IVd vì không có
-       con người/động vật/hóa chất trực tiếp tham gia, nhưng cần xác nhận
-       lại theo đúng mẫu).
- - [ ] Kế hoạch nghiên cứu có phê duyệt (chữ ký) của Hiệu trưởng -- xin
-       Cô Sương hướng dẫn quy trình xin chữ ký này ở trường.
- - [ ] Xác nhận lại ngày/hình thức góp ý với BioTuring và Gene Solutions
-       (mục 3 ở trên) để điền chính xác, không ghi chung chung.
+8) Phê duyệt và đánh giá rủi ro của cơ sở giáo dục
+   (Phần này do Hiệu trưởng xác nhận và đánh dấu, không phải học sinh tự
+   đánh giá. Nhận định tham khảo để trình Hiệu trưởng: dự án là phần mềm
+   phân tích dữ liệu, không có thí nghiệm trên người/động vật/hóa chất
+   trực tiếp; dữ liệu người thật dùng trong dự án là dữ liệu công khai, đã
+   ẩn danh, đã được một hội đồng đạo đức nước ngoài phê duyệt từ trước cho
+   phép dùng lại -- nên về bản chất là rủi ro thấp. Quyết định cuối cùng
+   (Có/Không) thuộc về Hiệu trưởng.)
+
+   Có yếu tố rủi ro: [ ]        Không: [ ]
+
+   ………, ngày ……tháng……năm 20…
+   Hiệu trưởng
+   (ký, ghi rõ họ tên và đóng dấu)
+
+
+PHIẾU IVb — CAM KẾT CỦA HỌC SINH VÀ NGƯỜI HƯỚNG DẪN NGHIÊN CỨU
+==================================================================
+(Nguyên văn lời cam kết đã có sẵn trong mẫu chính thức -- chỉ cần điền
+tên/ngày và ký tên thật, không cần soạn thêm nội dung. Nhắc: "Cam kết
+phải được ký TRƯỚC KHI tiến hành nghiên cứu" -- vì dự án đã bắt đầu từ
+15/05/2026, nên nhờ GVHD hướng dẫn cách xử lý phần ngày ký cho đúng quy
+định của BTC, ví dụ ký xác nhận ngày hiện tại nhưng ghi rõ dự án đã khởi
+động từ trước.)
+
+1) Học sinh và cha mẹ/người bảo trợ học sinh
+   Họ và tên học sinh: [CẦN ĐIỀN]   Chữ ký: __________   Ngày: __________
+   Cha mẹ/người bảo trợ -- Họ và tên: [CẦN ĐIỀN]   Chữ ký: __________
+   Ngày: __________
+
+2) Người hướng dẫn nghiên cứu
+   Họ và tên: Đào Thị Thảo Sương   Chữ ký: __________   Ngày: __________
+
+
+PHIẾU IVc — PHIẾU XÁC NHẬN CỦA CƠ QUAN NGHIÊN CỨU
+=====================================================
+CHƯA RÕ CÓ CẦN HAY KHÔNG -- xem CÂU HỎI 1 ở cuối file.
+
+Phiếu này chỉ áp dụng nếu học sinh đến LÀM VIỆC tại BioTuring/Gene
+Solutions (dùng thiết bị của họ, thực hiện thí nghiệm/nghiên cứu dưới sự
+giám sát của người ở đó), và phải do một người giám sát tại đó (không
+phải Nam Long, không phải GVHD) điền và ký, có đóng dấu cơ quan.
+
+Nếu đúng là trường hợp này, cần liên hệ người đã góp ý ở BioTuring/Gene
+Solutions để nhờ họ điền phiếu IVc (gồm cả xác nhận "nghiên cứu này có
+phải một phần việc của ông/bà", mô tả học sinh đã làm gì ở đó, thiết bị
+gì, giám sát thế nào) và ký đóng dấu.
+
+Nếu chỉ là buổi gặp/gọi để xin góp ý, phản biện chuyên môn (không dùng
+thiết bị, không làm thí nghiệm tại đó) thì KHÔNG cần phiếu này.
+
+
+PHIẾU IVd — PHIẾU ĐỒNG Ý CUNG CẤP THÔNG TIN/THAM GIA NGHIÊN CỨU
+===================================================================
+CHƯA RÕ CÓ CẦN HAY KHÔNG -- xem CÂU HỎI 2 ở cuối file. Nhận định ban đầu:
+NHIỀU KHẢ NĂNG KHÔNG CẦN, vì lý do sau:
+
+ - Bộ dữ liệu DDPR: "đối tượng nghiên cứu" là 65 bệnh nhân/người khỏe
+   mạnh trong nghiên cứu gốc (Good et al. 2018) -- họ đã ký đồng ý
+   (bao gồm đồng ý cho dùng lại dữ liệu và chia sẻ công khai) từ lúc
+   nghiên cứu gốc thực hiện, và dữ liệu đã được ẩn danh hoàn toàn trước
+   khi công bố. Dự án AskCell không tiếp xúc, không thu thập thêm dữ liệu
+   mới từ những người này, nên không cần (và không thể) xin phiếu IVd mới
+   từ họ.
+ - BioTuring/Gene Solutions: nếu đây là góp ý chuyên môn mang tính cố vấn
+   (như hỏi ý kiến một người thầy/chuyên gia), không phải "đối tượng
+   nghiên cứu hoặc tham gia cung cấp dữ liệu/thông tin" làm dữ liệu cho
+   dự án, thì không thuộc diện bắt buộc của phiếu IVd.
+
+Nếu GVHD hoặc BTC vẫn yêu cầu xác nhận với BioTuring/Gene Solutions, cách
+hợp lý hơn phiếu IVd (vốn dùng cho người tham gia nghiên cứu) là một thư
+xác nhận ngắn "đã góp ý cho dự án" từ phía họ -- không phải mẫu IVd.
+
+
+================================================================
+CÂU HỎI CẦN NAM LONG TRẢ LỜI ĐỂ HOÀN THIỆN PHẦN TRÊN
+================================================================
+CÂU HỎI 1 (ảnh hưởng mục 7 của IVa và cả phiếu IVc):
+Buổi gặp BioTuring và Gene Solutions là ĐẾN LÀM VIỆC/DÙNG THIẾT BỊ tại
+văn phòng của họ dưới sự giám sát của họ, hay là MỘT BUỔI GẶP/GỌI để xin
+góp ý, phản biện, hỏi đáp (không dùng thiết bị của họ)?
+
+CÂU HỎI 2 (ảnh hưởng phiếu IVd):
+Nội dung góp ý của BioTuring/Gene Solutions có được trích dẫn trực tiếp
+trong báo cáo dưới dạng "theo chuyên gia X cho biết..." hay chỉ dùng để
+tự điều chỉnh hướng nghiên cứu mà không trích tên/lời nói trực tiếp của
+ai trong báo cáo?
+
+Ngoài ra, cần thêm: ngày gặp cụ thể, hình thức (trực tiếp/online), tên
+người đại diện mỗi bên (nếu có thể xin), để điền chính xác vào các phiếu
+trên thay vì để trống.
