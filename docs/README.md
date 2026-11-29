@@ -23,6 +23,20 @@ works identically.
 
 ---
 
+**`PhuLucVI-KhaiBao-AI.docx`/`.pdf`** — Phụ lục VI, the AI/digital-tool
+declaration required for the national-round submission (Công văn
+7292/BGDĐT-GDPT), matching the official form's table layout exactly. The
+`.pdf` is print-ready as-is; open the `.docx` to fill in the blank personal
+fields (marked with blank underscores) before printing a final copy.
+
+**`PhuLucIV-HoSoPhapLy.docx`/`.pdf`** — Phụ lục IV, the legal/risk paperwork:
+phiếu IVa (school risk approval) and IVb (integrity commitment) filled in
+with known project facts, plus a last page of internal notes (clearly
+marked not-for-submission) explaining why phiếu IVc and IVd aren't attached.
+Same fill-in-blanks convention as above.
+
+---
+
 **`AskCell-Bao-Cao-Nghien-Cuu.html`** — the formal Vietnamese-language research
 report (báo cáo nghiên cứu) for a school science-fair submission, following the
 competition's required format (A4, 3/2/2/2 cm margins, Times New Roman 14,
