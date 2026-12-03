@@ -6,6 +6,12 @@ declaration required for the national-round submission (Công văn
 `.pdf` is print-ready as-is; open the `.docx` to fill in the blank personal
 fields (marked with blank underscores) before printing a final copy.
 
+**`PhuLucIV-HoSoPhapLy.docx`/`.pdf`** — Phụ lục IV, the legal/risk
+paperwork: phiếu IVa (school risk approval) and IVb (integrity commitment),
+left completely blank on purpose for full hand-filling (no mix of typed and
+handwritten fields). Last page is an internal-only note (not for
+submission) on why phiếu IVc and IVd aren't attached.
+
 ---
 
 **`AskCell-Bao-Cao-Nghien-Cuu.html`** — the formal Vietnamese-language research
