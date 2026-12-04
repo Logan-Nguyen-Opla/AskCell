@@ -1,16 +1,18 @@
 # docs
 
-**`PhuLucVI-KhaiBao-AI.docx`/`.pdf`** — Phụ lục VI, the AI/digital-tool
-declaration required for the national-round submission (Công văn
-7292/BGDĐT-GDPT), matching the official form's table layout exactly. The
-`.pdf` is print-ready as-is; open the `.docx` to fill in the blank personal
-fields (marked with blank underscores) before printing a final copy.
+**`PhuLucVI.docx`/`.pdf`** — Phụ lục VI, the AI/digital-tool declaration
+required for the national-round submission (Công văn 7292/BGDĐT-GDPT),
+matching the official form's table layout exactly, filled in with the
+team/school info and prompt-log summary. `.pdf` is print-ready as-is.
 
-**`PhuLucIV-HoSoPhapLy.docx`/`.pdf`** — Phụ lục IV, the legal/risk
-paperwork: phiếu IVa (school risk approval) and IVb (integrity commitment),
-left completely blank on purpose for full hand-filling (no mix of typed and
-handwritten fields). Last page is an internal-only note (not for
-submission) on why phiếu IVc and IVd aren't attached.
+**`PhuLucIV.docx`/`.pdf`** — Phụ lục IV, the legal/risk paperwork: phiếu
+IVa (school risk approval, mục 8 ticked "Không") and IVb (integrity
+commitment), filled in with real team/school/guardian info. IVb's
+signature dates are set to the project's actual start date (20/04/2026),
+since the form itself requires the commitment to be signed before
+research began. Phiếu IVc/IVd aren't attached -- the BioTuring/Gene
+Solutions contact was a feedback meeting only, not supervised off-site
+work or a research subject providing data.
 
 ---
 
